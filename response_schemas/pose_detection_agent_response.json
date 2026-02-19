@@ -1,0 +1,39 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "domain": { "type": "string" },
+      "code_blocks": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "file_path": { "type": "string" },
+            "language": { "type": "string" },
+            "code": { "type": "string" },
+            "description": { "type": "string" }
+          },
+          "required": ["file_path", "language", "code", "description"]
+        }
+      },
+      "landmark_schema": { "type": "string" },
+      "algorithms": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "description": { "type": "string" },
+            "complexity": { "type": "string" }
+          },
+          "required": ["name", "description", "complexity"]
+        }
+      },
+      "notes": { "type": "string" }
+    },
+    "required": ["domain", "code_blocks", "landmark_schema", "algorithms", "notes"]
+  }
+}

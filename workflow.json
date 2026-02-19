@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Developer Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Dev Swarm Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "69973073e6d3f9483e207d55"
+    },
+    {
+      "id": "architecture_agent",
+      "type": "Agent",
+      "label": "Architecture Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69972ff025cb8c28e0542804"
+    },
+    {
+      "id": "pose_detection_agent",
+      "type": "Agent",
+      "label": "Pose Detection Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997303a4311691865b2dbd5"
+    },
+    {
+      "id": "performance_agent",
+      "type": "Agent",
+      "label": "Performance Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997305a25cb8c28e0542808"
+    },
+    {
+      "id": "gamification_agent",
+      "type": "Agent",
+      "label": "Gamification Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997303baf750e230a90283e"
+    },
+    {
+      "id": "uiux_agent",
+      "type": "Agent",
+      "label": "UI/UX Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997303b08c71ee275255c7a"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Unified Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "architecture_agent" },
+    { "source": "manager_agent", "target": "pose_detection_agent" },
+    { "source": "manager_agent", "target": "performance_agent" },
+    { "source": "manager_agent", "target": "gamification_agent" },
+    { "source": "manager_agent", "target": "uiux_agent" },
+    { "source": "architecture_agent", "target": "output_node" },
+    { "source": "pose_detection_agent", "target": "output_node" },
+    { "source": "performance_agent", "target": "output_node" },
+    { "source": "gamification_agent", "target": "output_node" },
+    { "source": "uiux_agent", "target": "output_node" }
+  ]
+}

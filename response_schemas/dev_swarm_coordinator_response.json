@@ -1,0 +1,68 @@
+{
+  "agent_name": "Dev Swarm Coordinator",
+  "agent_id": "69973073e6d3f9483e207d55",
+  "description": "Coordinates all sub-agents for MediaPipe/Expo Go development tasks. Analyzes developer requests, decomposes into architecture/pose/performance/game/UI sub-tasks, routes to specialists, and aggregates outputs into unified, conflict-free code and guidance. Resolves cross-domain conflicts (e.g., performance vs visual fidelity).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "domains_involved": [
+      "string"
+    ],
+    "implementation": [
+      {
+        "domain": "string",
+        "code_blocks": [
+          {
+            "file_path": "string",
+            "language": "string",
+            "code": "string",
+            "description": "string"
+          }
+        ],
+        "notes": "string"
+      }
+    ],
+    "conflicts_resolved": [
+      {
+        "conflict": "string",
+        "resolution": "string",
+        "tradeoff": "string"
+      }
+    ],
+    "next_steps": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "summary": "sample string",
+    "domains_involved": [
+      "sample string"
+    ],
+    "implementation": [
+      {
+        "domain": "sample string",
+        "code_blocks": [
+          {
+            "file_path": "sample string",
+            "language": "sample string",
+            "code": "sample string",
+            "description": "sample string"
+          }
+        ],
+        "notes": "sample string"
+      }
+    ],
+    "conflicts_resolved": [
+      {
+        "conflict": "sample string",
+        "resolution": "sample string",
+        "tradeoff": "sample string"
+      }
+    ],
+    "next_steps": [
+      "sample string"
+    ]
+  }
+}

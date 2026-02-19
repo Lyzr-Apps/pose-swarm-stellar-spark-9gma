@@ -1,0 +1,70 @@
+{
+  "app_name": "PosePlay AI Agent Swarm",
+  "pattern": "manager-subagent",
+  "agents": {
+    "manager": {
+      "name": "Dev Swarm Coordinator",
+      "agent_id": "69973073e6d3f9483e207d55",
+      "model": "gpt-4o",
+      "provider": "openai",
+      "temperature": 0.3,
+      "managed_agents": [
+        "69972ff025cb8c28e0542804",
+        "6997303a4311691865b2dbd5",
+        "6997305a25cb8c28e0542808",
+        "6997303baf750e230a90283e",
+        "6997303b08c71ee275255c7a"
+      ]
+    },
+    "sub_agents": [
+      {
+        "name": "Architecture Agent",
+        "agent_id": "69972ff025cb8c28e0542804",
+        "model": "gpt-4o",
+        "provider": "openai",
+        "temperature": 0.2,
+        "workflow_node_id": "architecture_agent"
+      },
+      {
+        "name": "Pose Detection Agent",
+        "agent_id": "6997303a4311691865b2dbd5",
+        "model": "gpt-4o",
+        "provider": "openai",
+        "temperature": 0.2,
+        "workflow_node_id": "pose_detection_agent"
+      },
+      {
+        "name": "Performance Agent",
+        "agent_id": "6997305a25cb8c28e0542808",
+        "model": "gpt-4o",
+        "provider": "openai",
+        "temperature": 0.2,
+        "workflow_node_id": "performance_agent"
+      },
+      {
+        "name": "Gamification Agent",
+        "agent_id": "6997303baf750e230a90283e",
+        "model": "gpt-4o",
+        "provider": "openai",
+        "temperature": 0.5,
+        "workflow_node_id": "gamification_agent"
+      },
+      {
+        "name": "UI/UX Agent",
+        "agent_id": "6997303b08c71ee275255c7a",
+        "model": "gpt-4o",
+        "provider": "openai",
+        "temperature": 0.4,
+        "workflow_node_id": "uiux_agent"
+      }
+    ]
+  },
+  "response_schemas": {
+    "architecture_agent": "response_schemas/architecture_agent_response.json",
+    "pose_detection_agent": "response_schemas/pose_detection_agent_response.json",
+    "performance_agent": "response_schemas/performance_agent_response.json",
+    "gamification_agent": "response_schemas/gamification_agent_response.json",
+    "uiux_agent": "response_schemas/ui_ux_agent_response.json",
+    "manager": "response_schemas/dev_swarm_coordinator_response.json"
+  }
+}
